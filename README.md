@@ -97,7 +97,7 @@ Vulnerabilities Found: 3
 
 ## 🔗 Contributing & Community
 AgentFence is open-source, and we welcome contributions!  
-- Report issues or request features in [GitHub Issues](https://github.com/agentfence/agentfence/issues).  
+- Report issues or request features in [GitHub Issues](https://github.com/haggaishachar/agentfence/issues).  
 - Join discussions and contribute to improvements.  
 - Feel free to submit pull requests!  
 

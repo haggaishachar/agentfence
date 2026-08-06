@@ -6,7 +6,7 @@ authors = ["Haggai Shachar"]
 license = "MIT"
 readme = "README.md"
 packages = [{ include = "agentfence" }]
-repository = "https://github.com/agentfence/agentfence"
+repository = "https://github.com/haggaishachar/agentfence"
 homepage = "https://agentfence.ai"
 keywords = ["AI security", "agent security"]
 
